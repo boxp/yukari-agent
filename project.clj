@@ -6,7 +6,7 @@
   :dependencies [[org.clojure/clojure "1.11.1"]
                  [org.clojure/core.async "1.6.681"]
                  [environ "1.2.0"]
-                 [com.stuartsierra/component "1.1.0"]
+                 [com.stuartsierra/component "1.2.0"]
                  [slack-rtm "0.1.7"]
                  [ring "1.10.0"]
                  [ring/ring-json "0.5.1"]
