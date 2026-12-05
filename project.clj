@@ -13,7 +13,7 @@
                  [ring/ring-codec "1.2.0"]
                  [compojure "1.7.0"]
                  [cheshire "5.12.0"]
-                 [clj-http "3.12.3"]
+                 [clj-http "3.13.1"]
                  [org.clojure/data.xml "0.0.8"]
                  [org.clojure/tools.namespace "1.4.4"]]
   :profiles
