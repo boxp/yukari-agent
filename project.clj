@@ -11,7 +11,7 @@
                  [ring "1.10.0"]
                  [ring/ring-json "0.5.1"]
                  [ring/ring-codec "1.2.0"]
-                 [compojure "1.7.0"]
+                 [compojure "1.7.2"]
                  [cheshire "5.12.0"]
                  [clj-http "3.12.3"]
                  [org.clojure/data.xml "0.0.8"]
