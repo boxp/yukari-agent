@@ -8,7 +8,7 @@
                  [environ "1.2.0"]
                  [com.stuartsierra/component "1.1.0"]
                  [slack-rtm "0.1.7"]
-                 [ring "1.10.0"]
+                 [ring "1.15.6"]
                  [ring/ring-json "0.5.1"]
                  [ring/ring-codec "1.2.0"]
                  [compojure "1.7.0"]
