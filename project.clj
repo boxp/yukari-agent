@@ -4,7 +4,7 @@
   :license {:name "Eclipse Public License"
             :url "http://www.eclipse.org/legal/epl-v10.html"}
   :dependencies [[org.clojure/clojure "1.11.1"]
-                 [org.clojure/core.async "1.6.681"]
+                 [org.clojure/core.async "1.9.865"]
                  [environ "1.2.0"]
                  [com.stuartsierra/component "1.1.0"]
                  [slack-rtm "0.1.7"]
