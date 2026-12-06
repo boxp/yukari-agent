@@ -10,7 +10,7 @@
                  [slack-rtm "0.1.7"]
                  [ring "1.15.6"]
                  [ring/ring-json "0.5.1"]
-                 [ring/ring-codec "1.2.0"]
+                 [ring/ring-codec "1.3.0"]
                  [compojure "1.7.2"]
                  [cheshire "5.13.0"]
                  [clj-http "3.13.1"]
